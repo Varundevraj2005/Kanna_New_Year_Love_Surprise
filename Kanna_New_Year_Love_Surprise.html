@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#160d25">
+<title>For My Love — A New Year Surprise ❤️</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Noto+Sans+Kannada:wght@400;500;600&display=swap');
+:root{--pink:#ff78aa;--gold:#ffd99a;--cream:#fff0e7;--ink:#100a1c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:#fff7fb;background:radial-gradient(ellipse at 50% -10%,#71335f 0,#2a173d 38%,#100a1c 78%);font-family:'DM Sans',sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.15;background-image:radial-gradient(#fff 0.7px,transparent .7px);background-size:27px 27px;z-index:0}
+main{width:min(960px,92%);margin:auto;padding:35px 0 65px;position:relative;z-index:1}
+.hero{min-height:56vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:30px 0}
+.eyebrow{letter-spacing:3px;text-transform:uppercase;color:#f4bcd2;font-size:.72rem;font-weight:700}
+h1,h2,h3{font-family:'Playfair Display',serif}h1{font-size:clamp(2.8rem,8vw,6rem);line-height:1.04;margin:15px 0;color:#ffe3ed;text-shadow:0 0 30px #ff6fa766}
+.hero p{max-width:620px;color:#f4cddd;line-height:1.8;font-size:1.05rem}
+.scrollhint{margin-top:22px;color:#d9a9c2;font-size:.8rem;letter-spacing:2px}
+.card{margin:24px 0;padding:clamp(22px,4vw,38px);border:1px solid #ffffff26;border-radius:26px;background:linear-gradient(145deg,#ffffff12,#ffffff06);box-shadow:0 18px 55px #0004;backdrop-filter:blur(14px);text-align:center}
+h2{font-size:clamp(1.7rem,4vw,2.5rem);color:var(--gold);margin:0 0 12px}
+.sub{color:#e5bbce;line-height:1.7}
+.lamp-area{display:grid;place-items:center;min-height:240px}
+.lamp-button{border:0;background:transparent;cursor:pointer;font-size:6.4rem;filter:drop-shadow(0 0 14px #ffc15b);transition:transform .35s;animation:sway 3s ease-in-out infinite}
+.lamp-button:hover{transform:scale(1.1) rotate(-5deg)}
+@keyframes sway{0%,100%{rotate:-3deg}50%{rotate:3deg}}
+.flame{font-size:2rem;opacity:0;transform:scale(.2);transition:.5s}
+.lamp-area.lit .flame{opacity:1;transform:scale(1.4);filter:drop-shadow(0 0 18px #ffb347)}
+.lamp-reveal{display:none;color:#ffe3a9;font-family:'Playfair Display',serif;font-size:clamp(1.6rem,5vw,2.7rem);text-shadow:0 0 22px #ff9e42}
+.lamp-area.lit .lamp-reveal{display:block;animation:riseIn .8s both}
+@keyframes riseIn{from{opacity:0;transform:translateY(25px) scale(.8)}to{opacity:1;transform:none}}
+.kanna-note{font-family:'Playfair Display',serif;font-size:clamp(1.1rem,2.6vw,1.35rem);line-height:1.95;color:#ffedf4;max-width:740px;margin:20px auto}
+.four-lines{font-family:'Playfair Display',serif;color:#ffe0eb;font-size:clamp(1.05rem,2.5vw,1.35rem);line-height:2.05;margin:22px auto}
+.counter{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:22px 0}
+.unit{padding:17px 8px;border-radius:17px;background:#170e29;border:1px solid #f28bb54d}
+.unit strong{display:block;font-size:clamp(1.45rem,4vw,2.3rem);color:#ffd5e5;font-variant-numeric:tabular-nums}
+.unit span{font-size:.7rem;letter-spacing:1.4px;color:#d6a8bd;text-transform:uppercase}
+.date-line{color:#e8c0d1;font-size:.9rem;line-height:1.7}
+.gifts{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:22px}
+.gift{min-height:165px;border:1px solid #f4a6c84d;border-radius:20px;background:linear-gradient(145deg,#512544,#261632);color:white;padding:18px 12px;cursor:pointer;font:inherit;transition:transform .3s,box-shadow .3s;box-shadow:0 10px 25px #0003}
+.gift:hover{transform:translateY(-7px) rotate(-1deg);box-shadow:0 0 28px #ff77aa55}
+.gift-icon{display:block;font-size:2.8rem;margin-bottom:9px;transition:transform .4s}
+.gift.open .gift-icon{transform:scale(1.25) rotate(12deg)}
+.gift-message{display:none;color:#ffe5b4;font-family:'Playfair Display',serif;line-height:1.55;font-size:1.02rem}
+.gift.open .gift-message{display:block;animation:riseIn .5s both}
+.gift.open .gift-label{display:none}
+.quote{white-space:pre-line;font-family:'Playfair Display',serif;font-size:1.13rem;line-height:2;color:#ffedf3;margin:18px auto}
+.kannada{font-family:'Noto Sans Kannada',sans-serif;line-height:2.15;font-size:1.04rem}
+.english-quote{font-size:1.15rem}
+.greeting{font-size:1.35rem;line-height:1.9;color:#ffe2eb}
+.countdown{display:flex;justify-content:center;gap:11px;flex-wrap:wrap;margin:25px 0}
+.countdown .unit{min-width:82px}
+#midnightMessage{display:none;font-family:'Playfair Display',serif;font-size:clamp(2rem,6vw,4.2rem);color:#ffe7a9;text-shadow:0 0 28px #ffad42;line-height:1.25}
+#midnightMessage.show{display:block;animation:riseIn 1s both}
+footer{text-align:center;color:#cda9bd;font-size:.8rem;padding:25px 0}
+.heart{position:fixed;z-index:0;bottom:-35px;pointer-events:none;color:#ff75a8;animation:floatUp linear forwards;text-shadow:0 0 12px #ff579b}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(45deg);opacity:0}}
+.burst{position:fixed;z-index:10;pointer-events:none;font-size:1.25rem;animation:burst 1.45s ease-out forwards}
+@keyframes burst{0%{opacity:1;transform:translate(0,0) scale(.5)}100%{opacity:0;transform:translate(var(--x),var(--y)) scale(1.6)}}
+.glow{animation:glow 1.8s ease-in-out infinite alternate}
+@keyframes glow{to{text-shadow:0 0 38px #ffb4d2,0 0 70px #ff5e9d}}
+@media(max-width:620px){.counter{grid-template-columns:repeat(2,1fr)}.gifts{grid-template-columns:repeat(2,1fr)}.hero{min-height:48vh}.gift{min-height:150px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<main>
+<section class="hero">
+ <div class="eyebrow">A little midnight magic · made just for you</div>
+ <h1 class="glow">Happy New Year,<br>My Love ❤️</h1>
+ <p>Out of all the moments in this world, my favourite ones are the moments that have you in them. Tonight, this little universe is only for you.</p>
+ <div class="scrollhint">SCROLL DOWN FOR YOUR SURPRISE ↓</div>
+</section>
+
+<section class="card">
+ <h2>Light our little world 🪔</h2>
+ <p class="sub">Tap the lamp and let a little love light up the night.</p>
+ <div class="lamp-area" id="lampArea">
+  <div class="flame">🔥</div>
+  <button class="lamp-button" id="lampButton" aria-label="Light the lamp">🪔</button>
+  <div class="lamp-reveal">HAPPY NEW YEAR, MY LOVE! ❤️</div>
+  <p class="sub" id="lampHint">Your touch is the magic.</p>
+ </div>
+</section>
+
+<section class="card">
+ <h2>A note from Kanna 💌</h2>
+ <p class="kanna-note">My love, you made an ordinary day become the beginning of my favourite story. Thank you for choosing me and for bringing so much warmth into my world. I hope this new year gives you countless reasons to smile, and I hope I get to be beside you through them. No matter how many calendars change, you will always be one of my sweetest reasons to believe in love. ❤️</p>
+ <div class="four-lines">
+  You are my favourite thought at the start of every day,<br>
+  My calm in every storm, my smile along the way.<br>
+  Every new year feels brighter with you in my view,<br>
+  And every tomorrow is beautiful because it leads to you. ❤️
+ </div>
+</section>
+
+<section class="card">
+ <h2>Our little timeline ⏳</h2>
+ <p class="sub">From the day you accepted my love — 23 October 2026 — until midnight, 1 January 2027.</p>
+ <div class="counter" id="relationshipCounter">
+  <div class="unit"><strong id="months">02</strong><span>Months</span></div>
+  <div class="unit"><strong id="days">09</strong><span>Days</span></div>
+  <div class="unit"><strong id="hours">00</strong><span>Hours</span></div>
+  <div class="unit"><strong id="minutes">00</strong><span>Minutes</span></div>
+ </div>
+ <p class="date-line" id="relationshipCaption">Counting our beautiful time together…</p>
+</section>
+
+<section class="card">
+ <h2>Six little gifts, six reasons to smile 🎁</h2>
+ <p class="sub">Choose each gift and open the tiny surprise waiting inside.</p>
+ <div class="gifts">
+  <button class="gift"><span class="gift-icon">🎁</span><span class="gift-label">Gift 01 · Tap to open</span><span class="gift-message">Your smile is my favourite notification. 😊</span></button>
+  <button class="gift"><span class="gift-icon">💗</span><span class="gift-label">Gift 02 · Tap to open</span><span class="gift-message">If I could save one moment, it would be every moment with you. ✨</span></button>
+  <button class="gift"><span class="gift-icon">🌙</span><span class="gift-label">Gift 03 · Tap to open</span><span class="gift-message">Even the moon has competition when you shine. 🌙</span></button>
+  <button class="gift"><span class="gift-icon">🧸</span><span class="gift-label">Gift 04 · Tap to open</span><span class="gift-message">A warm hug, whenever you need one. Consider this your first. 🤗</span></button>
+  <button class="gift"><span class="gift-icon">💌</span><span class="gift-label">Gift 05 · Tap to open</span><span class="gift-message">You make my ordinary days feel like celebrations. 💌</span></button>
+  <button class="gift"><span class="gift-icon">💎</span><span class="gift-label">Gift 06 · Tap to open</span><span class="gift-message">My favourite treasure is not a thing — it is us. ❤️</span></button>
+ </div>
+</section>
+
+<section class="card">
+ <h2>One promise from my heart ❤️</h2>
+ <div class="quote english-quote">I'll stop loving you
+
+when Tom eats Jerry,
+
+when a battery hits 101%,
+
+when fake flowers dies,
+
+when time hits 25,
+
+when it's February 30th.</div>
+</section>
+
+<section class="card">
+ <h2>ನನ್ನ ಮನಸ್ಸಿನ ಮಾತು ❤️</h2>
+ <div class="quote kannada">ಅವಳಿಂದರೆ ನನ್ನ ಪಾಲಿಗೆ ಕೇವಲ ಒಬ್ಬ ವ್ಯಕ್ತಿಯಲ್ಲ...
+
+ನನ್ನ ಬದುಕಿನ ಸವಿಯ ಭಾವನೆಗಳಿಗೆ ಕಾರಣವಾದ ಒಂದು ಸುಂದರ ಅನುಭವ.
+
+ಅವಳನ್ನು ಪ್ರತಿದಿನ ನೋಡಬೇಕೆಂಬ ಹಠವಿಲ್ಲ,
+
+ಆದರೆ ನೆನಪಿಸಿಕೊಳ್ಳದ ದಿನವಿಲ್ಲ.
+
+ಅವಳ ಬಗ್ಗೆ ಎಷ್ಟು ಬರದರೂ ಕಡಿಮೆಯೇ,
+
+ಏಕೆಂದರೆ ಅವಳನ್ನು ವರ್ಣಿಸಲು ಪದಗಳಿಗಿಂತ ಭಾವನೆಗಳೇ ಹೆಚ್ಚು ಬೇಕು.
+
+ಜಗಳಕ್ಕೆ ಅವಳು ಒಬ್ಬ ಕಾರಣವಾದರೂ,
+
+ಆದರೆ ನನ್ನ ಮನಸ್ಸಿನ ಕಡೆಯಲ್ಲಿ ಅವಳ ಸ್ಥಾನ ಮಾತ್ರ ಯಾರಿಗೂ ಸಿಗದಷ್ಟು ವಿಶೇಷ...!!</div>
+</section>
+
+<section class="card">
+ <h2>A little greeting-card truth 💝</h2>
+ <div class="greeting">Not only for<br>Today or Tomorrow.<br><strong>I choose you</strong><br>for lifetime and it is<br>never going to change. ❤️</div>
+</section>
+
+<section class="card" id="midnightCard">
+ <h2>Our countdown to a brand-new year ✨</h2>
+ <p class="sub">When the clock welcomes 1 January 2027, your final surprise will appear.</p>
+ <div class="countdown">
+  <div class="unit"><strong id="cdDays">00</strong><span>Days</span></div>
+  <div class="unit"><strong id="cdHours">00</strong><span>Hours</span></div>
+  <div class="unit"><strong id="cdMinutes">00</strong><span>Minutes</span></div>
+  <div class="unit"><strong id="cdSeconds">00</strong><span>Seconds</span></div>
+ </div>
+ <div id="midnightMessage">🎆 Happy New Year,<br>O My Wife! ❤️</div>
+ <p class="sub" id="countdownCaption">A new chapter, with you in my heart.</p>
+</section>
+<footer>Made with all my love · from Kanna ❤️</footer>
+</main>
+<script>
+const target = new Date('2027-01-01T00:00:00+05:30').getTime();
+const start = new Date('2026-10-23T00:00:00+05:30').getTime();
+const pad = n => String(n).padStart(2,'0');
+
+function calendarDiff(from,to){
+ let a=new Date(from), b=new Date(to);
+ let months=(b.getFullYear()-a.getFullYear())*12+(b.getMonth()-a.getMonth());
+ let anchor=new Date(a); anchor.setMonth(anchor.getMonth()+months);
+ if(anchor> b){months--;anchor=new Date(a);anchor.setMonth(anchor.getMonth()+months);}
+ let days=Math.floor((b-anchor)/86400000);
+ let remainder=b-anchor-days*86400000;
+ return {months,days,hours:Math.floor(remainder/3600000),minutes:Math.floor((remainder%3600000)/60000)};
+}
+function update(){
+ const now=Date.now(), capped=Math.min(now,target), left=Math.max(0,target-now);
+ const d=calendarDiff(start,capped);
+ document.getElementById('months').textContent=pad(d.months);
+ document.getElementById('days').textContent=pad(d.days);
+ document.getElementById('hours').textContent=pad(d.hours);
+ document.getElementById('minutes').textContent=pad(d.minutes);
+ document.getElementById('relationshipCaption').textContent =
+   now>=target ? 'Our counter is lovingly paused at 12:00 AM on 1 January 2027.' :
+   'Every second from 23 October 2026 is another little part of our story.';
+ document.getElementById('cdDays').textContent=pad(Math.floor(left/86400000));
+ document.getElementById('cdHours').textContent=pad(Math.floor(left/3600000)%24);
+ document.getElementById('cdMinutes').textContent=pad(Math.floor(left/60000)%60);
+ document.getElementById('cdSeconds').textContent=pad(Math.floor(left/1000)%60);
+ if(left===0 && !window.midnightCelebrated){
+   window.midnightCelebrated=true;
+   document.getElementById('midnightMessage').classList.add('show');
+   document.getElementById('countdownCaption').textContent='May this year bring us more love, laughter and beautiful memories. ❤️';
+   fireworks(100);
+ }
+}
+update();setInterval(update,250);
+
+document.getElementById('lampButton').addEventListener('click',()=>{
+ document.getElementById('lampArea').classList.add('lit');
+ document.getElementById('lampHint').textContent='Look what your magic has lit up! ❤️';
+ fireworks(45);
+});
+document.querySelectorAll('.gift').forEach((gift,i)=>gift.addEventListener('click',()=>{
+ gift.classList.toggle('open');
+ if(gift.classList.contains('open')) fireworks(12);
+}));
+function fireworks(count=24){
+ const symbols=['💖','✨','🎆','💗','🌟','🎇'];
+ for(let i=0;i<count;i++){
+  const s=document.createElement('span');s.className='burst';
+  s.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  s.style.left=(8+Math.random()*84)+'vw';s.style.top=(15+Math.random()*65)+'vh';
+  s.style.setProperty('--x',(Math.random()*300-150)+'px');
+  s.style.setProperty('--y',(Math.random()*-260-40)+'px');
+  document.body.appendChild(s);setTimeout(()=>s.remove(),1600);
+ }
+}
+function floatingHeart(){
+ const h=document.createElement('span');h.className='heart';h.textContent=['❤','♡','💗'][Math.floor(Math.random()*3)];
+ h.style.left=Math.random()*100+'vw';h.style.fontSize=(12+Math.random()*23)+'px';
+ h.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(h);setTimeout(()=>h.remove(),14500);
+}
+setInterval(floatingHeart,850);
+</script>
+</body>
+</html>
